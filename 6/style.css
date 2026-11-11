@@ -1,0 +1,155 @@
+*
+{
+    overflow-wrap: anywhere;
+}
+
+bold
+{
+    font-weight: bold;
+}
+
+body
+{
+   background-color: rgb(212, 235, 255);
+}
+
+main
+{
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+    row-gap: 0.3rem;
+}
+
+h1
+{
+    color: rgb(241, 148, 41);
+}
+
+h2
+{
+    color:rgb(32, 32, 255)
+}
+
+h3
+{
+    color:rgb(79, 107, 0)
+}
+
+.sidebar
+{
+    display: block;
+    border-style: solid;
+    border-color: black;
+    background-color: aquamarine;
+    grid-column: 1/4;
+    grid-row: 2;
+    position: sticky;
+    text-align: center;
+    left:0.1rem;
+    padding:0.3rem;
+    margin-bottom: 1rem;
+}
+
+.froggo
+{
+    display: block;
+    grid-column: 1/4;
+    size: 50%;
+    padding: -1rem;
+}
+
+.froggo:hover
+{
+    animation: rotatefull 0.8s ease forwards;
+}
+
+@keyframes rotatefull
+{
+    to
+    {
+        rotate: 360deg;
+    }
+}
+
+.desc
+{
+    display: block;
+    border-style: double;
+    grid-column: 4/17;
+    text-align: center;
+    margin-left: 0.7rem;
+}
+
+.mainblock
+{
+    display: grid;
+    border-style: solid;
+    border-radius: 0.3rem;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column: 4/17;
+    column-gap: 0.2rem;
+    grid-row: 2;
+    text-align: left;
+    margin-left: 0.7rem;
+    padding-left: 0.2rem;
+    background: linear-gradient(74deg, rgb(26, 0, 56), black 30%, rgb(26, 0, 56));
+}
+
+.mainblock ul
+{
+    font-size: larger;
+    display: block;
+    border-style: solid;
+    grid-column: 1;
+    list-style: square;
+    background: linear-gradient(65deg, green 40%, gray);
+}
+
+.mainblock ul *
+{
+    margin-left: -0.5rem;
+}
+
+.mainblock .stats
+{
+    font-size: large;
+    display: block;
+    grid-column: 2/4;
+    border-style: solid;
+    margin: 0.5rem;
+    background: linear-gradient(54deg, rgb(115, 115, 221) 45%, grey);
+}
+
+@media screen and (max-width: 600px)
+{
+    .sidebar
+    {
+        display: none;
+    }
+
+    .mainblock
+    {
+        grid-column: 1/-1;    
+    }
+}
+
+@media screen and (max-width: 400px)
+{
+    h1
+    {
+        font-size: large;
+    }
+
+    .mainblock ul
+    {
+        font-size: large;
+        grid-column: 1/-1;
+        padding-bottom: 0.2rem;
+    }
+
+    .mainblock .stats
+    {
+        grid-column: 1/-1;
+        padding-bottom: 0.2rem;
+    }
+}
