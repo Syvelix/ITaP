@@ -1,0 +1,6 @@
+@mixin grid1{
+    display: grid;
+    @content;
+    column-gap: 0.5rem;
+    row-gap: 0.5rem;
+}

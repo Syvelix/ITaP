@@ -1,0 +1,9 @@
+@use 'colorpack';
+
+input[type="checkbox"]:checked ~ label{
+    color:colorpack.$synced-color;
+}
+
+input[type="checkbox"]:not(checked) ~ label{
+    color:colorpack.$unsynced-color;
+}

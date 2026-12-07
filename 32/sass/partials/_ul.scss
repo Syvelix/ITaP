@@ -1,0 +1,24 @@
+@use 'colorpack';
+@use 'blockpack';
+
+$linames: ("mment", "mring", "special");
+
+ul{
+    display: flex;
+    list-style: none;
+    background-color: colorpack.$ul-bg-color;
+    padding: blockpack.$default-padding;
+    justify-content: space-around;
+    
+    
+    li{
+        display: block;
+        border-style: solid;
+        border-radius: blockpack.$default-bradius;
+        padding: blockpack.$default-padding;
+        margin-left: 0.3em;
+        label{
+            font-size: small;
+        }
+    }
+}

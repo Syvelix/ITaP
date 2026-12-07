@@ -1,0 +1,5 @@
+@use 'colorpack';
+
+body{
+    background-color: colorpack.$body-bg-color;
+}

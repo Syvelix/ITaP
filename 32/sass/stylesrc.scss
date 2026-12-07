@@ -1,0 +1,17 @@
+@use 'partials/syncs' as syncs;
+@use 'partials/fontpack' as fontpack;
+@use 'partials/colorpack' as colorpack;
+
+@use 'partials/headers';
+@use 'partials/body';
+@use 'partials/main';
+@use 'partials/mgroups';
+@use 'partials/ul';
+
+*{
+   font: 1rem fontpack.$ULTRAKILL;
+}
+
+hr{
+   border-color: red;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<body style="font-family: 'Roboto', Arial, sans-serif; background-color: #f4f7f9;">
+
+    
+    <head>
+        
+        <link rel="stylesheet" href="styles.css">
+
+        
+        <style>
+            
+            body {
+              
+                background-color: #f4f7f9 !important; 
+            }
+
+            #main-title {
+                
+                text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); 
+            }
+        </style>
+    </head>
+
+    <div class="dashboard" style="padding: 30px; border: 2px solid #3498db;"> 
+        
+        
+        <h1 id="main-title">Интерфейс оператора РЛС</h1>
+
+        
+        <nav>
+            <ul style="list-style: none;"> 
+                <li><a href="#sectors" style="color: #e74c3c; font-weight: bold;">Секторы</a></li>
+                <li><a href="#targets">Цели</a></li>
+                <li><a href="#coords">Координаты</a></li>
+                <li><a href="#log">Журнал событий</a></li>
+            </ul>
+        </nav>
+
+        
+        <section id="sectors" class="sector-panel">
+            <h2 style="color: #3498db;">Обзор секторов</h2>
+            
+            
+            <div class="card target-card primary-target">
+                <h3>Сектор A (Север)</h3>
+                <p>Датчик: SR-001 | Статус: Активен</p>
+                <span class="interference high-risk">Помехи: Высокие</span>
+            </div>
+
+           
+            <div class="card target-card secondary-target">
+                <h3>Сектор B (Запад)</h3>
+                <p>Датчик: SR-005 | Статус: Под наблюдением</p>
+                <span class="interference medium-risk">Помехи: Средние</span>
+            </div>
+
+           
+            <div class="card target-card critical-target">
+                <h3>Сектор C (Восток)</h3>
+                <p>Датчик: SR-012 | Статус: Тревога</p>
+                <span class="interference severe-risk">Помехи: Критические</span>
+            </div>
+
+        </section>
+
+        
+        <section id="coords" class="coord-display">
+            <h2>Текущие координаты цели</h2>
+            <div class="card coord-box">
+                <p class="coord primary-coord">Широта: 55.751234</p>
+                <p class="coord secondary-coord">Долгота: 37.619900</p>
+            </div>
+        </section>
+
+        
+        <section id="log" class="event-log">
+            <h2>Журнал событий</h2>
+            <ul style="list-style: none;">
+                <li><span class="timestamp">[09:45:12]</span> <i class="icon-alert">⚠</i> Обнаружен новый объект в Секторе C.</li>
+                <li><span class="timestamp">[09:30:01]</span> <i class="icon-ok">✓</i> Проверка связи прошла успешно.</li>
+                <li><span class="timestamp">[08:15:45]</span> <i class="icon-warn">⚠️</i> Уровень помех в Секторе B превысил порог.</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>

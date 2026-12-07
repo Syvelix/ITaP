@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: #f4f7f9;
+    line-height: 1.6;
+}
+
+#main-title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: #3498db;
+    font-size: 1.5em;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+.card a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.card a:hover {
+    color: #e74c3c;
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: rgb(236, 240, 241);
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.target-card {
+    border-left: 5px solid #3498db;
+    transition: transform 0.2s;
+}
+
+.primary-target {
+    background-color: #ecf0f1;
+    border-left-color: #2ecc71;
+}
+
+.target-card h3 {
+    font-size: 1.4em;
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+.target-card p {
+    font-family: 'Georgia', serif;
+    font-size: 1em;
+    color: #555555;
+    text-align: left;
+    text-decoration: none;
+}
+
+.interference {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.high-risk {
+    background-color: #f39c12;
+    color: white;
+}
+
+.medium-risk {
+    background-color: #e67e22;
+    color: white;
+}
+
+.severe-risk {
+    background-color: red;
+    color: white;
+}
+
+.coord-box {
+    text-align: center;
+}
+
+.coord {
+    font-size: 1.2em;
+    margin: 8px 0;
+    padding: 5px 0;
+}
+
+.primary-coord {
+    color: #3498db;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.secondary-coord {
+    color: #7f8c8d;
+}
+
+.event-log ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.event-log li {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95em;
+}
+
+.event-log li {
+    margin-bottom: 5px;
+}
+
+.timestamp {
+    font-weight: 700;
+    color: #2980b9;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.icon-alert {
+    color: red;
+    margin-right: 8px;
+}
+.icon-ok {
+    color: lime;
+    margin-right: 8px;
+}
+.icon-warn {
+    color: #f39c12;
+    margin-right: 8px;
+}

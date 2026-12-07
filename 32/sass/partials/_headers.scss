@@ -1,0 +1,29 @@
+@use 'colorpack';
+@use 'fontpack';
+
+$head-colors:("1":colorpack.$h1-color, "2":colorpack.$h2-color, "3":colorpack.$h3-color, "4":colorpack.$h4-color, "5":colorpack.$h5-color);
+$head-fsizes:("1":xx-large, "2":x-large, "3":larger, "4":large, "5":medium);
+$head-lspacings:("1":fontpack.$h1-lspacing, "2":fontpack.$h2-lspacing, "3":fontpack.$h3-lspacing);
+
+@each $index, $color in $head-colors{
+    h#{$index}{
+        color: $color;
+    }
+}
+
+@each $index, $fsize in $head-fsizes{
+    h#{$index}{
+        font-size: $fsize;
+    }
+}
+
+@each $index, $lspasing in $head-lspacings{
+    h#{$index}{
+        letter-spacing: $lspasing;
+    }
+}
+
+h1{
+    display: block;
+    text-align: center;
+}
