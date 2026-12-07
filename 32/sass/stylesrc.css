@@ -88,6 +88,7 @@ section.mgroups {
 }
 section.mgroups h2 {
   grid-column: 1/-1;
+  color: rgb(0, 255, 8);
 }
 section.mgroups section.mment {
   background-color: rgb(18, 0, 0);

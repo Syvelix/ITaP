@@ -1,7 +1,9 @@
 @use 'colorpack';
 @use 'gridpack';
+@use 'syncs';
 
 $mtypes: ("mment":colorpack.$mment-bg-color, "mring":colorpack.$mring-bg-color, "special":colorpack.$special-bg-color);
+$gud: 1;
 
 section.mgroups{
     @include gridpack.grid1{grid-template-columns: repeat(3, 1fr);};
@@ -11,6 +13,9 @@ section.mgroups{
 
     h2{
         grid-column: 1/-1;
+        @if $gud{
+            color: colorpack.$synced-color;
+        }
     }
     @each $name, $bgcolor in $mtypes{
         section.#{$name}{
